@@ -8,7 +8,7 @@ import AccordionSummary from '@mui/material/AccordionSummary';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import FormControl from '@mui/material/FormControl';
 import ListItemText from '@mui/material/ListItemText';
-import MenuItem from '@mui/material/MenuItem';
+import ListItemButton from '@mui/material/ListItemButton';
 import Typography from '@mui/material/Typography';
 import { useTranslation } from 'react-i18next';
 
@@ -278,7 +278,7 @@ export default function createMultiVolumeSelector({ endpoint, identifier }) {
                 {!loading && !error && (
                   <FormControl style={styles.formControl}>
                     {items.map(item => (
-                      <MenuItem
+                      <ListItemButton
                         key={item.id}
                         onClick={() => browseToManifest(item.id)}
                         selected={item.id === selectedValue}
@@ -299,7 +299,7 @@ export default function createMultiVolumeSelector({ endpoint, identifier }) {
                         >
                           {item.label}
                         </ListItemText>
-                      </MenuItem>
+                      </ListItemButton>
                     ))}
                   </FormControl>
                 )}
