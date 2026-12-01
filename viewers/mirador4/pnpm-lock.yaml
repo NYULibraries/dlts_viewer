@@ -25,7 +25,7 @@ importers:
         version: 9.6.0(@types/react@19.2.17)(react@18.3.1)
       mirador:
         specifier: 4.3.0
-        version: 4.3.0(8dfe4bda649d70133d78b96ffe4c00bd)
+        version: 4.3.0(5ba06de88ed8e94b7b26761b29703f80)
       openseadragon:
         specifier: ^6.0.2
         version: 6.0.2
@@ -40,7 +40,7 @@ importers:
         version: 18.3.1(react@18.3.1)
       react-i18next:
         specifier: ^15.0.0
-        version: 15.7.4(i18next@25.10.10)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: 15.7.4(i18next@26.7.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
     devDependencies:
       '@babel/preset-react':
         specifier: ^7.28.5
@@ -1239,10 +1239,10 @@ packages:
   html-parse-stringify@3.0.1:
     resolution: {integrity: sha512-KknJ50kTInJ7qIScF3jeaFRpMpE8/lfiTdzf/twXyPBLAGrLRTmkz3AdTnKeh40X8k9L2fdYwEp/42WGXIRGcg==}
 
-  i18next@25.10.10:
-    resolution: {integrity: sha512-cqUW2Z3EkRx7NqSyywjkgCLK7KLCL6IFVFcONG7nVYIJ3ekZ1/N5jUsihHV6Bq37NfhgtczxJcxduELtjTwkuQ==}
+  i18next@26.7.2:
+    resolution: {integrity: sha512-RsOY3BeaCDdkk52NeJSFAXELQ2rQXBO/tOub6L8ue2ICPfR/FRDWDOfEDg4xMPd1SqO5goVYQ6i72qWEUB/PPw==}
     peerDependencies:
-      typescript: ^5 || ^6
+      typescript: ^5 || ^6 || ^7
     peerDependenciesMeta:
       typescript:
         optional: true
@@ -3320,9 +3320,7 @@ snapshots:
     dependencies:
       void-elements: 3.1.0
 
-  i18next@25.10.10:
-    dependencies:
-      '@babel/runtime': 7.29.7
+  i18next@26.7.2: {}
 
   immer@11.2.14: {}
 
@@ -3455,7 +3453,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.2.17
 
-  mirador@4.3.0(8dfe4bda649d70133d78b96ffe4c00bd):
+  mirador@4.3.0(5ba06de88ed8e94b7b26761b29703f80):
     dependencies:
       '@custom-react-hooks/use-element-size': 1.5.1(react@18.3.1)
       '@emotion/cache': 11.14.0
@@ -3475,7 +3473,7 @@ snapshots:
       copy-to-clipboard: 3.3.3
       deepmerge: 4.3.1
       dompurify: 3.4.11
-      i18next: 25.10.10
+      i18next: 26.7.2
       lodash: 4.18.1
       manifesto.js: 4.3.4
       merge-refs: 2.0.0(@types/react@19.2.17)
@@ -3491,7 +3489,7 @@ snapshots:
       react-dnd-touch-backend: 16.0.1
       react-dom: 18.3.1(react@18.3.1)
       react-error-boundary: 6.1.6(@types/react@19.2.17)(react@18.3.1)
-      react-i18next: 15.7.4(i18next@25.10.10)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-i18next: 15.7.4(i18next@26.7.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-intersection-observer: 10.0.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-mosaic-component: 7.2.1(@types/react@19.2.17)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-redux: 9.3.0(@types/react@19.2.17)(react@18.3.1)(redux@5.0.1)
@@ -3706,11 +3704,11 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.2.17
 
-  react-i18next@15.7.4(i18next@25.10.10)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  react-i18next@15.7.4(i18next@26.7.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
       '@babel/runtime': 7.29.7
       html-parse-stringify: 3.0.1
-      i18next: 25.10.10
+      i18next: 26.7.2
       react: 18.3.1
     optionalDependencies:
       react-dom: 18.3.1(react@18.3.1)
