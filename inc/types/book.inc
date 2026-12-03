@@ -188,10 +188,20 @@ function dlts_viewer_book_dispatcher($entity, $seq) {
 
   $identifier = $wrapper->field_identifier->value();
 
-  if (!empty($seq) && isset($seq['sequence']) && is_array($seq['sequence'])) {
-    $sequence = $seq['sequence'][0];
+  if (!empty($seq) && isset($seq['sequence'])) {
+    $sequence = is_array($seq['sequence']) ? $seq['sequence'][0] : $seq['sequence'];
   } else {
     $sequence = "1";
+  }
+
+  // Book pages use the new Mirador viewer by default. The metadata "display"
+  // pane (where $seq is the string "display") keeps using the legacy renderer.
+  if (is_array($seq) && !empty($seq['sequence'])) {
+    $record = dlts_noid_load($identifier);
+
+    if ($record) {
+      return dlts_viewer_embed_dispatcher($record, $sequence);
+    }
   }
 
   $do_not_render_identifiers = ['fales_sc000040', 'fales_sc000043'];
