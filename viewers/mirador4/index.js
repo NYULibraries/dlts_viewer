@@ -5,8 +5,8 @@ import LanguageSelector from "./plugins/LanguageSelector.jsx";
 import createMultiVolumeSelector from "./plugins/createMultiVolumeSelector.jsx";
 import CollectionInfo from "./plugins/CollectionInfo.jsx";
 import HideBottomNavIndex from "./plugins/HideBottomNavIndex.jsx";
-import enableHistory from "./modules/history.js";
-import enableEvents, { VIEWER_EVENTS } from "./modules/events.js";
+import enableHistory from "./plugins/history.js";
+import enableEvents, { VIEWER_EVENTS } from "./plugins/events.js";
 
 import "./style.css";
 
