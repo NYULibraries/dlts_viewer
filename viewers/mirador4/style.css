@@ -81,3 +81,10 @@ div.MuiToolbar-root.MuiToolbar-dense.mirador-window-top-bar {
 .dlts-photos .mirador-window-top-bar h2 + * {
   margin-left: auto;
 }
+
+/* hide element at mobile widths */
+@media (max-width: 700px) {
+  .dlts-hide-mobile {
+    display: none !important;
+  }
+}

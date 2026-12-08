@@ -87,11 +87,12 @@ const MiradorImageTools = ({
         <>
           <ControlContainer>
             <ImageRotation label={t('rotateRight')} onClick={() => toggleRotate(90)} variant="right" />
-            <ImageRotation label={t('rotateLeft')} onClick={() => toggleRotate(-90)} variant="left" />
-            <ImageFlip flipped={flip} label={t('flip')} onClick={toggleFlip} />
+            <ImageRotation className="dlts-hide-mobile" label={t('rotateLeft')} onClick={() => toggleRotate(-90)} variant="left" />
+            <ImageFlip className="dlts-hide-mobile" flipped={flip} label={t('flip')} onClick={toggleFlip} />
           </ControlContainer>
           <ControlContainer>
             <ImageTool
+              className="dlts-hide-mobile"
               type="brightness"
               label={t('brightness')}
               max={200}
@@ -112,6 +113,7 @@ const MiradorImageTools = ({
               <ContrastIcon style={{ transform: 'rotate(180deg)' }} />
             </ImageTool>
             <ImageTool
+              className="dlts-hide-mobile"
               type="saturate"
               label={t('saturation')}
               max={200}
@@ -122,6 +124,7 @@ const MiradorImageTools = ({
               <GradientIcon />
             </ImageTool>
             <ImageTool
+              className="dlts-hide-mobile"
               type="grayscale"
               variant="toggle"
               label={t('greyscale')}
@@ -132,6 +135,7 @@ const MiradorImageTools = ({
               <TonalityIcon />
             </ImageTool>
             <ImageTool
+              className="dlts-hide-mobile"
               type="invert"
               variant="toggle"
               label={t('invert')}

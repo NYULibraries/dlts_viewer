@@ -36,6 +36,7 @@ const ImageToolToggleButton = styled(MiradorMenuButton)(({ theme: { palette }, o
 
 const ImageTool = ({
   children,
+  className,
   label,
   max = 100,
   min = 0,
@@ -62,7 +63,7 @@ const ImageTool = ({
   const id = `${windowId}-${type}`;
 
   return (
-    <div style={{ display: 'inline-block' }}>
+    <div className={className} style={{ display: 'inline-block' }}>
       <ImageToolToggleButton
         id={`${id}-label`}
         aria-label={label}
@@ -91,6 +92,7 @@ const ImageTool = ({
 
 ImageTool.propTypes = {
   children: PropTypes.node.isRequired,
+  className: PropTypes.string,
   label: PropTypes.string.isRequired,
   max: PropTypes.number,
   min: PropTypes.number,
